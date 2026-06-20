@@ -1,16 +1,37 @@
-## Hi there 👋
+# ¡Hola! Soy [Franklin Guevara] 👋
 
-<!--
-**franklingue/franklingue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Sobre mí
+Soy un apasionado *[Tu Rol, ej. Desarrollador Web Full Stack / Ingeniero de Software]* enfocado en crear soluciones eficientes, limpias y escalables. Me encanta aprender nuevas tecnologías y colaborar en proyectos de código abierto.
 
-Here are some ideas to get you started:
+- 🌍 Resido en *[Francisco de Orellana, Ecuador]*
+- 💼 Actualmente trabajo en *[mercadoecuador/ Lomejor echo en Ecuador"]*
+- 🌱 Estoy profundizando mis conocimientos en *[DevOPS]*
+- 💬 Pregúntame sobre *[Arquitectura de Software, Aws, Terraform, Github, Php, Mysql]*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tecnologías y Herramientas
+
+| Área | Tecnologías |
+| :--- | :--- |
+| *Frontend* | ![HTML5](https://shields.io) ![CSS3](https://shields.io) ![JavaScript](https://shields.io) ![React](https://shields.io) |
+| *Backend* | ![NodeJS](https://shields.io) ![Python](https://shields.io) |
+| *Herramientas* | ![Git](https://shields.io) ![Docker](https://shields.io) |
+
+---
+
+### 📈 Mis Estadísticas de GitHub
+
+Aquí puedes ver mi actividad general en la plataforma:
+
+![Estadísticas de GitHub](https://vercel.app)
+![Lenguajes más usados](https://vercel.app)
+
+---
+
+### 📫 Conéctate conmigo
+
+¡Siempre estoy abierto a charlar sobre código o nuevas ideas!
+
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Correo](https://shields.io)](mailto:franklingue@hotmail.com)
